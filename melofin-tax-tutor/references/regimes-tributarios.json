@@ -1,0 +1,393 @@
+{
+  "version": "1.0.0",
+  "last_reviewed": "2026-12-16",
+  "jurisdiction": "Brasil",
+  "sources": [
+    {
+      "id": "ctn",
+      "title": "Lei 5.172/1966 (CTN)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+    },
+    {
+      "id": "lc123",
+      "title": "Lei Complementar 123/2006",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+    },
+    {
+      "id": "lc224",
+      "title": "Lei Complementar 224/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm"
+    },
+    {
+      "id": "l9249",
+      "title": "Lei 9.249/1995",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+    },
+    {
+      "id": "l9430",
+      "title": "Lei 9.430/1996",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
+    },
+    {
+      "id": "l9718",
+      "title": "Lei 9.718/1998",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9718.htm"
+    },
+    {
+      "id": "l10637",
+      "title": "Lei 10.637/2002",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm"
+    },
+    {
+      "id": "l10833",
+      "title": "Lei 10.833/2003",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm"
+    },
+    {
+      "id": "lc87",
+      "title": "Lei Complementar 87/1996",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm"
+    },
+    {
+      "id": "lc116",
+      "title": "Lei Complementar 116/2003",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+    }
+  ],
+  "items": [
+    {
+      "id": "simples-limites",
+      "valid_from": "2018-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "lc123"
+      ],
+      "verify": false,
+      "receita_bruta_anual_maxima": 4800000,
+      "sublimite_icms_iss": 3600000,
+      "fator_r_minimo": 0.28,
+      "formula_aliquota_efetiva": "(RBT12 * aliquota_nominal - parcela_deduzir) / RBT12",
+      "observacao": "Há vedações e particularidades por atividade; 'fator r' alterna Anexos III e V."
+    },
+    {
+      "id": "simples-anexos",
+      "valid_from": "2018-01-01",
+      "valid_until": "2026-12-31",
+      "source_ids": [
+        "lc123"
+      ],
+      "verify": false,
+      "anexo_I_comercio": [
+        {
+          "rbt12_ate": 180000,
+          "aliquota_nominal": 0.04,
+          "parcela_deduzir": 0
+        },
+        {
+          "rbt12_ate": 360000,
+          "aliquota_nominal": 0.073,
+          "parcela_deduzir": 5940
+        },
+        {
+          "rbt12_ate": 720000,
+          "aliquota_nominal": 0.095,
+          "parcela_deduzir": 13860
+        },
+        {
+          "rbt12_ate": 1800000,
+          "aliquota_nominal": 0.107,
+          "parcela_deduzir": 22500
+        },
+        {
+          "rbt12_ate": 3600000,
+          "aliquota_nominal": 0.143,
+          "parcela_deduzir": 87300
+        },
+        {
+          "rbt12_ate": 4800000,
+          "aliquota_nominal": 0.19,
+          "parcela_deduzir": 378000
+        }
+      ],
+      "anexo_II_industria": [
+        {
+          "rbt12_ate": 180000,
+          "aliquota_nominal": 0.045,
+          "parcela_deduzir": 0
+        },
+        {
+          "rbt12_ate": 360000,
+          "aliquota_nominal": 0.078,
+          "parcela_deduzir": 5940
+        },
+        {
+          "rbt12_ate": 720000,
+          "aliquota_nominal": 0.1,
+          "parcela_deduzir": 13860
+        },
+        {
+          "rbt12_ate": 1800000,
+          "aliquota_nominal": 0.112,
+          "parcela_deduzir": 22500
+        },
+        {
+          "rbt12_ate": 3600000,
+          "aliquota_nominal": 0.147,
+          "parcela_deduzir": 85500
+        },
+        {
+          "rbt12_ate": 4800000,
+          "aliquota_nominal": 0.3,
+          "parcela_deduzir": 720000
+        }
+      ],
+      "anexo_III_servicos": [
+        {
+          "rbt12_ate": 180000,
+          "aliquota_nominal": 0.06,
+          "parcela_deduzir": 0
+        },
+        {
+          "rbt12_ate": 360000,
+          "aliquota_nominal": 0.112,
+          "parcela_deduzir": 9360
+        },
+        {
+          "rbt12_ate": 720000,
+          "aliquota_nominal": 0.135,
+          "parcela_deduzir": 17640
+        },
+        {
+          "rbt12_ate": 1800000,
+          "aliquota_nominal": 0.16,
+          "parcela_deduzir": 35640
+        },
+        {
+          "rbt12_ate": 3600000,
+          "aliquota_nominal": 0.21,
+          "parcela_deduzir": 125640
+        },
+        {
+          "rbt12_ate": 4800000,
+          "aliquota_nominal": 0.33,
+          "parcela_deduzir": 648000
+        }
+      ],
+      "anexo_IV_servicos": [
+        {
+          "rbt12_ate": 180000,
+          "aliquota_nominal": 0.045,
+          "parcela_deduzir": 0
+        },
+        {
+          "rbt12_ate": 360000,
+          "aliquota_nominal": 0.09,
+          "parcela_deduzir": 8100
+        },
+        {
+          "rbt12_ate": 720000,
+          "aliquota_nominal": 0.102,
+          "parcela_deduzir": 12420
+        },
+        {
+          "rbt12_ate": 1800000,
+          "aliquota_nominal": 0.14,
+          "parcela_deduzir": 39780
+        },
+        {
+          "rbt12_ate": 3600000,
+          "aliquota_nominal": 0.22,
+          "parcela_deduzir": 183780
+        },
+        {
+          "rbt12_ate": 4800000,
+          "aliquota_nominal": 0.33,
+          "parcela_deduzir": 828000
+        }
+      ],
+      "anexo_V_servicos": [
+        {
+          "rbt12_ate": 180000,
+          "aliquota_nominal": 0.155,
+          "parcela_deduzir": 0
+        },
+        {
+          "rbt12_ate": 360000,
+          "aliquota_nominal": 0.18,
+          "parcela_deduzir": 4500
+        },
+        {
+          "rbt12_ate": 720000,
+          "aliquota_nominal": 0.195,
+          "parcela_deduzir": 9900
+        },
+        {
+          "rbt12_ate": 1800000,
+          "aliquota_nominal": 0.205,
+          "parcela_deduzir": 17100
+        },
+        {
+          "rbt12_ate": 3600000,
+          "aliquota_nominal": 0.23,
+          "parcela_deduzir": 62100
+        },
+        {
+          "rbt12_ate": 4800000,
+          "aliquota_nominal": 0.305,
+          "parcela_deduzir": 540000
+        }
+      ],
+      "observacao": "A partir de 2027 a LC 214/2025 ajusta a partilha para IBS/CBS: conferir os anexos vigentes."
+    },
+    {
+      "id": "presumido-geral",
+      "valid_from": "2014-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "l9718",
+        "l9249",
+        "l9430"
+      ],
+      "verify": false,
+      "receita_total_maxima_ano_anterior": 78000000,
+      "presuncao_irpj": {
+        "revenda_combustiveis": 0.016,
+        "comercio_industria": 0.08,
+        "transporte_de_cargas": 0.08,
+        "demais_transportes": 0.16,
+        "servicos_em_geral": 0.32
+      },
+      "presuncao_csll": {
+        "comercio_industria": 0.12,
+        "servicos_em_geral": 0.32
+      },
+      "observacao": "Há exceções (ex.: serviços hospitalares). Receitas financeiras e ganhos de capital entram integralmente."
+    },
+    {
+      "id": "presumido-acrescimo-irpj",
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "lc224"
+      ],
+      "verify": true,
+      "regra": "Percentuais de presunção majorados em 10% (8% vira 8,8%; 32% vira 35,2%) apenas sobre a receita bruta que exceder R$ 5 milhões no ano (referência trimestral de R$ 1,25 milhão)."
+    },
+    {
+      "id": "presumido-acrescimo-csll",
+      "valid_from": "2026-04-01",
+      "valid_until": null,
+      "source_ids": [
+        "lc224"
+      ],
+      "verify": true,
+      "regra": "Mesma majoração de 10% para a CSLL, observada a noventena. Há discussão judicial."
+    },
+    {
+      "id": "irpj-csll",
+      "valid_from": "1997-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "l9249",
+        "l9430"
+      ],
+      "verify": false,
+      "irpj": 0.15,
+      "irpj_adicional": 0.1,
+      "adicional_sobre_lucro_acima_de_por_mes": 20000,
+      "csll_regra_geral": 0.09,
+      "observacao": "Instituições financeiras e seguradoras têm CSLL diferente."
+    },
+    {
+      "id": "lucro-real",
+      "valid_from": "1997-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "l9430",
+        "l9249"
+      ],
+      "verify": false,
+      "base": "Lucro contábil + adições - exclusões - compensações (LALUR/LACS)",
+      "trava_prejuizo_fiscal": 0.3,
+      "apuracao": [
+        "trimestral",
+        "anual com estimativas mensais"
+      ]
+    },
+    {
+      "id": "pis-cofins-cumulativo",
+      "valid_from": "1999-02-01",
+      "valid_until": "2026-12-31",
+      "source_ids": [
+        "l9718"
+      ],
+      "verify": false,
+      "pis": 0.0065,
+      "cofins": 0.03,
+      "observacao": "Regra geral do Lucro Presumido; extintos a partir de 2027."
+    },
+    {
+      "id": "pis-cofins-nao-cumulativo",
+      "valid_from": "2004-02-01",
+      "valid_until": "2026-12-31",
+      "source_ids": [
+        "l10637",
+        "l10833"
+      ],
+      "verify": false,
+      "pis": 0.0165,
+      "cofins": 0.076,
+      "observacao": "Regra geral do Lucro Real, com créditos; há regimes especiais."
+    },
+    {
+      "id": "icms",
+      "valid_from": "1996-11-01",
+      "valid_until": "2032-12-31",
+      "source_ids": [
+        "lc87"
+      ],
+      "verify": true,
+      "interestadual": {
+        "regra": 0.12,
+        "origem_sul_sudeste_exceto_ES_para_N_NE_CO_ES": 0.07,
+        "importados": 0.04
+      },
+      "observacao": "Alíquota interna varia por UF: confirmar no RICMS. Redução gradual em 2029–2032."
+    },
+    {
+      "id": "iss",
+      "valid_from": "2003-08-01",
+      "valid_until": "2032-12-31",
+      "source_ids": [
+        "lc116"
+      ],
+      "verify": false,
+      "aliquota_minima": 0.02,
+      "aliquota_maxima": 0.05,
+      "observacao": "Definida por lei municipal. Redução gradual em 2029–2032."
+    },
+    {
+      "id": "ctn-principais",
+      "valid_from": "1967-01-01",
+      "valid_until": null,
+      "source_ids": [
+        "ctn"
+      ],
+      "verify": false,
+      "artigos": {
+        "3": "conceito de tributo",
+        "97": "legalidade",
+        "113": "obrigação principal e acessória",
+        "114": "fato gerador",
+        "142": "lançamento",
+        "150": "lançamento por homologação",
+        "151": "suspensão da exigibilidade",
+        "156": "extinção do crédito",
+        "173": "decadência",
+        "174": "prescrição"
+      }
+    }
+  ],
+  "valid_from": "2026-01-01",
+  "valid_until": null
+}

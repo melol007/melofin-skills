@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "last_reviewed": "2026-12-16",
+  "jurisdiction": "Brasil",
+  "sources": [
+    {
+      "id": "ec132",
+      "title": "Emenda Constitucional 132/2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "id": "lc214",
+      "title": "Lei Complementar 214/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    },
+    {
+      "id": "lc227",
+      "title": "Lei Complementar 227/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    }
+  ],
+  "cards": [
+    {
+      "id": "FC-01",
+      "year": 2026,
+      "topic": "teste",
+      "question": "Quais as alíquotas de teste em 2026?",
+      "answer": "CBS 0,9% e IBS 0,1%.",
+      "source_id": "lc214",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-02",
+      "year": 2026,
+      "topic": "teste",
+      "question": "O valor de teste aumenta a carga?",
+      "answer": "Em regra não: é compensável com PIS/Cofins, e o recolhimento pode ser dispensado para quem cumpre as obrigações acessórias.",
+      "source_id": "lc214",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-03",
+      "year": 2026,
+      "topic": "documentos",
+      "question": "Uma nota sem o grupo IBS/CBS está automaticamente rejeitada?",
+      "answer": "Não se deve presumir: depende das regras de validação e do cronograma da nota técnica vigente, do regime do emitente e da operação.",
+      "source_id": "lc214",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-04",
+      "year": 2027,
+      "topic": "cbs",
+      "question": "O que acontece com PIS e Cofins em 2027?",
+      "answer": "São extintos e substituídos pela CBS.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-05",
+      "year": 2027,
+      "topic": "is",
+      "question": "Quando começa o Imposto Seletivo?",
+      "answer": "Em 2027.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-06",
+      "year": 2027,
+      "topic": "ipi",
+      "question": "O IPI acaba em 2027?",
+      "answer": "Não: tem alíquota zerada, exceto para produtos com industrialização incentivada na Zona Franca de Manaus.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-07",
+      "year": 2027,
+      "topic": "ibs",
+      "question": "Qual o IBS em 2027 e 2028?",
+      "answer": "0,1% no total (0,05% estadual e 0,05% municipal), com CBS reduzida em 0,1 ponto percentual.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-08",
+      "year": 2029,
+      "topic": "icms-iss",
+      "question": "Quanto resta de ICMS/ISS em 2029?",
+      "answer": "90% das alíquotas.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-09",
+      "year": 2030,
+      "topic": "icms-iss",
+      "question": "E em 2030?",
+      "answer": "80%.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-10",
+      "year": 2031,
+      "topic": "icms-iss",
+      "question": "E em 2031?",
+      "answer": "70%.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-11",
+      "year": 2032,
+      "topic": "icms-iss",
+      "question": "E em 2032?",
+      "answer": "60%.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-12",
+      "year": 2033,
+      "topic": "icms-iss",
+      "question": "O que ocorre em 2033?",
+      "answer": "ICMS e ISS são extintos; vigora o IBS pleno ao lado da CBS.",
+      "source_id": "ec132",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-13",
+      "year": 2026,
+      "topic": "governanca",
+      "question": "Quem administra o IBS?",
+      "answer": "O Comitê Gestor do IBS, disciplinado pela LC 227/2026.",
+      "source_id": "lc227",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    },
+    {
+      "id": "FC-14",
+      "year": 2027,
+      "topic": "conceito",
+      "question": "Qual o princípio de crédito do IBS/CBS?",
+      "answer": "Não cumulatividade ampla, com vedações como bens e serviços de uso ou consumo pessoal.",
+      "source_id": "lc214",
+      "valid_from": "2026-01-01",
+      "valid_until": "2033-12-31"
+    }
+  ],
+  "valid_from": "2026-01-01",
+  "valid_until": null
+}

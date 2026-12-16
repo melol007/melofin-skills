@@ -1,0 +1,148 @@
+{
+  "version": "1.0.0",
+  "last_reviewed": "2026-12-16",
+  "jurisdiction": "Brasil",
+  "sources": [
+    {
+      "id": "ec132",
+      "title": "Emenda Constitucional 132/2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "id": "lc214",
+      "title": "Lei Complementar 214/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+    },
+    {
+      "id": "lc227",
+      "title": "Lei Complementar 227/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    }
+  ],
+  "tributos_novos": {
+    "CBS": "federal",
+    "IBS": "estados, DF e municípios, gerido pelo Comitê Gestor",
+    "IS": "Imposto Seletivo, federal"
+  },
+  "years": [
+    {
+      "year": 2026,
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 100,
+      "eventos": [
+        "Ano de teste: CBS 0,9% e IBS 0,1%",
+        "Valores compensáveis com PIS/Cofins; recolhimento dispensável para quem cumpre as obrigações acessórias, nas condições da LC 214/2025",
+        "PIS/Cofins, IPI, ICMS e ISS permanecem"
+      ],
+      "aliquotas_teste": {
+        "CBS": 0.009,
+        "IBS": 0.001
+      }
+    },
+    {
+      "year": 2027,
+      "valid_from": "2027-01-01",
+      "valid_until": "2027-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 100,
+      "eventos": [
+        "CBS passa a ser cobrada plenamente e PIS/Cofins são extintos",
+        "Começa o Imposto Seletivo",
+        "IPI reduzido a zero, salvo produtos com industrialização incentivada na Zona Franca de Manaus",
+        "IBS de 0,1% (0,05% estadual e 0,05% municipal); CBS reduzida em 0,1 ponto percentual"
+      ]
+    },
+    {
+      "year": 2028,
+      "valid_from": "2028-01-01",
+      "valid_until": "2028-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 100,
+      "eventos": [
+        "Mantém a sistemática de 2027"
+      ]
+    },
+    {
+      "year": 2029,
+      "valid_from": "2029-01-01",
+      "valid_until": "2029-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 90,
+      "eventos": [
+        "Início da substituição de ICMS e ISS pelo IBS: ambos a 90% das alíquotas"
+      ]
+    },
+    {
+      "year": 2030,
+      "valid_from": "2030-01-01",
+      "valid_until": "2030-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 80,
+      "eventos": [
+        "ICMS e ISS a 80%; IBS sobe proporcionalmente"
+      ]
+    },
+    {
+      "year": 2031,
+      "valid_from": "2031-01-01",
+      "valid_until": "2031-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 70,
+      "eventos": [
+        "ICMS e ISS a 70%"
+      ]
+    },
+    {
+      "year": 2032,
+      "valid_from": "2032-01-01",
+      "valid_until": "2032-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 60,
+      "eventos": [
+        "ICMS e ISS a 60%"
+      ]
+    },
+    {
+      "year": 2033,
+      "valid_from": "2033-01-01",
+      "valid_until": "2033-12-31",
+      "source_ids": [
+        "ec132",
+        "lc214"
+      ],
+      "icms_iss_percentual_mantido": 0,
+      "eventos": [
+        "ICMS e ISS extintos; IBS e CBS em regime pleno"
+      ]
+    }
+  ],
+  "alertas": [
+    "As alíquotas de referência de IBS e CBS são fixadas em ato próprio: não presumir percentual.",
+    "Prazos de opção do Simples pelo regime regular, split payment e obrigações acessórias dependem de regulamento: conferir a norma vigente."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_until": null
+}
