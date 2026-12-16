@@ -1,0 +1,21 @@
+# Glossário
+
+- **Ano-calendário:** ano em que o dinheiro foi recebido.
+- **Exercício:** ano em que se declara.
+- **Ajuste anual:** acerto entre o imposto devido no ano e o que já foi pago.
+- **Base de cálculo:** renda tributável menos deduções.
+- **Alíquota:** percentual aplicado à base.
+- **Parcela a deduzir:** valor subtraído para a tabela funcionar por faixas.
+- **IRRF:** imposto retido na fonte.
+- **Carnê-leão:** pagamento mensal sobre valores recebidos de pessoa física ou do exterior.
+- **DARF:** guia de pagamento de tributos federais.
+- **Rendimento isento:** não paga IR, mas pode precisar ser declarado.
+- **Tributação exclusiva:** imposto definitivo, fora do ajuste (ex.: 13º).
+- **Dedução:** gasto que reduz a base ou o imposto.
+- **Restituição:** devolução do que foi pago a mais.
+- **Malha fina:** declaração retida por inconsistência.
+- **Retificadora:** nova declaração que corrige a anterior.
+- **PGBL / VGBL:** previdência privada; só o PGBL deduz.
+- **Ganho de capital:** lucro na venda de bem ou direito.
+- **FII:** fundo de investimento imobiliário.
+- **Informe de rendimentos:** comprovante anual da fonte pagadora.

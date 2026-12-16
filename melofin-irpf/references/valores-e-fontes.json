@@ -1,0 +1,435 @@
+{
+  "version": "1.0.0",
+  "last_reviewed": "2026-12-16",
+  "jurisdiction": "Brasil",
+  "legenda_status": {
+    "confirmado": "lido no texto da página oficial",
+    "conferir": "extraído por resumo automático da página oficial; conferir antes de usar",
+    "divergente": "fontes oficiais lidas não concordam",
+    "a_confirmar": "não publicado ou não verificado"
+  },
+  "sources": {
+    "tab2026": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+    "tab2025": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2025",
+    "quem": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/quem",
+    "prazo": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/prazo",
+    "pagamento": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento",
+    "faq": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/dirpf",
+    "l15270": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+    "l9250": "https://www.planalto.gov.br/ccivil_03/LEIS/L9250.htm",
+    "l9532": "https://www.planalto.gov.br/ccivil_03/LEIS/L9532.htm",
+    "l7713": "https://www.planalto.gov.br/ccivil_03/LEIS/L7713.htm",
+    "l8981": "https://www.planalto.gov.br/ccivil_03/LEIS/L8981.htm",
+    "l8668": "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm",
+    "l11033": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm",
+    "l11196": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11196.htm",
+    "l14754": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Lei/L14754.htm"
+  },
+  "itens": {
+    "tabela_mensal_2026": {
+      "valor": [
+        {
+          "ate": 2428.8,
+          "aliquota": 0,
+          "parcela_deduzir": 0
+        },
+        {
+          "ate": 2826.65,
+          "aliquota": 0.075,
+          "parcela_deduzir": 182.16
+        },
+        {
+          "ate": 3751.05,
+          "aliquota": 0.15,
+          "parcela_deduzir": 394.16
+        },
+        {
+          "ate": 4664.68,
+          "aliquota": 0.225,
+          "parcela_deduzir": 675.49
+        },
+        {
+          "ate": null,
+          "aliquota": 0.275,
+          "parcela_deduzir": 908.73
+        }
+      ],
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "tabela_anual_2026": {
+      "valor": [
+        {
+          "ate": 29145.6,
+          "aliquota": 0,
+          "parcela_deduzir": 0
+        },
+        {
+          "ate": 33919.8,
+          "aliquota": 0.075,
+          "parcela_deduzir": 2185.92
+        },
+        {
+          "ate": 45012.6,
+          "aliquota": 0.15,
+          "parcela_deduzir": 4729.91
+        },
+        {
+          "ate": 55976.16,
+          "aliquota": 0.225,
+          "parcela_deduzir": 8105.85
+        },
+        {
+          "ate": null,
+          "aliquota": 0.275,
+          "parcela_deduzir": 10904.66
+        }
+      ],
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31",
+      "exercicio": 2027
+    },
+    "tabela_anual_2025": {
+      "valor": [
+        {
+          "ate": 28467.2,
+          "aliquota": 0,
+          "parcela_deduzir": 0
+        },
+        {
+          "ate": 33919.8,
+          "aliquota": 0.075,
+          "parcela_deduzir": 2135.04
+        },
+        {
+          "ate": 45012.6,
+          "aliquota": 0.15,
+          "parcela_deduzir": 4679.03
+        },
+        {
+          "ate": 55976.16,
+          "aliquota": 0.225,
+          "parcela_deduzir": 8054.97
+        },
+        {
+          "ate": null,
+          "aliquota": 0.275,
+          "parcela_deduzir": 10853.78
+        }
+      ],
+      "fonte": "tab2025",
+      "status": "conferir",
+      "valid_from": "2025-01-01",
+      "valid_until": "2025-12-31",
+      "exercicio": 2026
+    },
+    "dependente_anual": {
+      "valor": 2275.08,
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "dependente_mensal": {
+      "valor": 189.59,
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "instrucao_limite_anual_por_pessoa": {
+      "valor": 3561.5,
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "desconto_simplificado_percentual": {
+      "valor": 0.2,
+      "fonte": "l9250",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "desconto_simplificado_teto_2026": {
+      "valor": 17640.0,
+      "fonte": "l9250",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "desconto_simplificado_teto_2025": {
+      "valor": 16754.34,
+      "fonte": "tab2025",
+      "status": "conferir",
+      "valid_from": "2025-01-01",
+      "valid_until": "2025-12-31"
+    },
+    "desconto_simplificado_mensal": {
+      "valor": 607.2,
+      "fonte": "tab2026",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "reducao_mensal": {
+      "valor": {
+        "isento_ate": 5000,
+        "reducao_maxima": 312.89,
+        "fim": 7350,
+        "constante": 978.62,
+        "coeficiente": 0.133145
+      },
+      "fonte": "l15270",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "reducao_anual": {
+      "valor": {
+        "isento_ate": 60000,
+        "reducao_maxima": 2694.15,
+        "fim": 88200,
+        "constante": 8429.73,
+        "coeficiente": 0.095575
+      },
+      "fonte": "l15270",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "tributacao_minima": {
+      "valor": {
+        "a_partir_de": 600000,
+        "aliquota_maxima": 0.1,
+        "aliquota_maxima_desde": 1200000
+      },
+      "fonte": "l15270",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "dividendos_retencao": {
+      "valor": {
+        "limite_mensal_por_empresa": 50000,
+        "aliquota": 0.1
+      },
+      "fonte": "l15270",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "pgbl_limite_percentual": {
+      "valor": 0.12,
+      "fonte": "l9532",
+      "status": "confirmado",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "doacoes_fundos": {
+      "valor": {
+        "limite_global_lei_9532": 0.06,
+        "limite_texto_l9250_art12": 0.12,
+        "por_fundo_na_declaracao": 0.03
+      },
+      "fonte": "faq",
+      "status": "divergente",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "obrigatoriedade_2026_ano_base_2025": {
+      "valor": {
+        "rendimentos_tributaveis_acima": 35584.0,
+        "isentos_ou_exclusivos_acima": 200000,
+        "receita_rural_acima": 177920.0,
+        "bens_acima": 800000,
+        "bolsa_vendas_acima": 40000
+      },
+      "fonte": "quem",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31"
+    },
+    "prazo_2026": {
+      "valor": {
+        "inicio": "2026-03-23",
+        "fim": "2026-05-29"
+      },
+      "fonte": "prazo",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31"
+    },
+    "obrigatoriedade_e_prazo_2027": {
+      "valor": null,
+      "fonte": "quem",
+      "status": "a_confirmar",
+      "valid_from": "2027-01-01",
+      "valid_until": null
+    },
+    "lotes_restituicao": {
+      "valor": null,
+      "fonte": "faq",
+      "status": "a_confirmar",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "prioridades_restituicao": {
+      "valor": [
+        "80 anos ou mais",
+        "60 anos ou mais, pessoa com deficiência ou doença grave",
+        "magistério como maior fonte de renda",
+        "pré-preenchida e Pix",
+        "pré-preenchida ou Pix",
+        "demais"
+      ],
+      "fonte": "faq",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "multa_atraso": {
+      "valor": {
+        "minima": 165.74,
+        "percentual_ao_mes": 0.01,
+        "maxima_percentual": 0.2
+      },
+      "fonte": "faq",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "quotas": {
+      "valor": {
+        "maximo": 8,
+        "valor_minimo": 50,
+        "imposto_minimo_para_parcelar": 100,
+        "juros": "Selic acumulada + 1% no mês do pagamento"
+      },
+      "fonte": "faq",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "retificadora_prazo_anos": {
+      "valor": 5,
+      "fonte": "faq",
+      "status": "conferir",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    },
+    "ganho_capital_faixas": {
+      "valor": [
+        {
+          "ate": 5000000,
+          "aliquota": 0.15
+        },
+        {
+          "ate": 10000000,
+          "aliquota": 0.175
+        },
+        {
+          "ate": 30000000,
+          "aliquota": 0.2
+        },
+        {
+          "ate": null,
+          "aliquota": 0.225
+        }
+      ],
+      "fonte": "l8981",
+      "status": "confirmado",
+      "valid_from": "2017-01-01",
+      "valid_until": null
+    },
+    "imovel_unico_isento_ate": {
+      "valor": 440000,
+      "fonte": "l9250",
+      "status": "confirmado",
+      "valid_from": "1996-01-01",
+      "valid_until": null,
+      "condicao": "sem outra alienação nos últimos 5 anos"
+    },
+    "imovel_reinvestimento_prazo_dias": {
+      "valor": 180,
+      "fonte": "l11196",
+      "status": "conferir",
+      "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "bens_pequeno_valor": {
+      "valor": {
+        "acoes_balcao": 20000,
+        "demais": 35000
+      },
+      "fonte": "l9250",
+      "status": "confirmado",
+      "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "acoes": {
+      "valor": {
+        "isencao_vendas_mes": 20000,
+        "aliquota_comum": 0.15,
+        "aliquota_day_trade": 0.2
+      },
+      "fonte": "l11033",
+      "status": "confirmado",
+      "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "renda_fixa_regressiva": {
+      "valor": [
+        {
+          "ate_dias": 180,
+          "aliquota": 0.225
+        },
+        {
+          "ate_dias": 360,
+          "aliquota": 0.2
+        },
+        {
+          "ate_dias": 720,
+          "aliquota": 0.175
+        },
+        {
+          "ate_dias": null,
+          "aliquota": 0.15
+        }
+      ],
+      "fonte": "l11033",
+      "status": "confirmado",
+      "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "fii": {
+      "valor": {
+        "ganho_venda_cotas": 0.2,
+        "rendimento_distribuido": "isento para PF se cotas negociadas em bolsa/balcão organizado, fundo com 100+ cotistas e investidor abaixo de 10%"
+      },
+      "fonte": "l8668",
+      "status": "confirmado",
+      "valid_from": "2004-01-01",
+      "valid_until": null,
+      "fonte_complementar": "l11033"
+    },
+    "lci_lca_cri_cra": {
+      "valor": "isentos para pessoa física; a Lei 15.588/2026 é anotada no dispositivo e não foi analisada",
+      "fonte": "l11033",
+      "status": "conferir",
+      "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "exterior_aliquota": {
+      "valor": 0.15,
+      "fonte": "l14754",
+      "status": "confirmado",
+      "valid_from": "2024-01-01",
+      "valid_until": null
+    }
+  }
+}
