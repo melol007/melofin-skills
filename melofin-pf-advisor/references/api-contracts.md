@@ -21,4 +21,4 @@ Resposta: `rules_version`, `files[]` (`status` `read`|`duplicate_file`), `summar
 `.../financiamento/pdf`, `.../metas/pdf`, `.../fatura/pdf`, `.../fatura/excel`. Só quando o usuário pedir o arquivo.
 
 ## GET /api/v1/market/indicators
-`mode`, `source`, `failure`, `notice`, `items[]` (`id` `selic_target`|`cdi`|`ipca_month`|`ipca_12m`|`tr`, `value`, `unit`, `status` `published`|`stale`|`unavailable`|`demo`, `reference_date`, `fetched_at`).
+`mode`, `source`, `cache_seconds`, `failure`, `notice`, `items[]` (`id` `selic_target`|`cdi`|`ipca_month`|`ipca_12m`|`tr`, `value`, `unit`, `status` `published`|`stale`|`unavailable`|`demo`, `reference_date`, `fetched_at`).
