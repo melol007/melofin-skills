@@ -3,7 +3,8 @@
 ## 1. company_case_simulator
 1. Coletar: data/ano, atividade e CNAE, UF e município, receita dos últimos 12 meses e do período, folha com pró-labore, margem, custos com direito a crédito, adições e exclusões do LALUR.
 2. Dados faltantes: propor premissas e marcá-las como tais.
-3. Testar elegibilidade antes de calcular (teto do Simples e do Presumido, vedações, fator r).
+3. Testar elegibilidade antes de calcular (teto do Simples e do Presumido, vedações, fator r). Recusar valores impossíveis (receita ou folha negativa) e pedir correção.
+   Conferir a vigência de cada item na data do fato gerador; sem tabela vigente, não calcular aquele tributo.
 4. Calcular cada regime aplicável em tabela: tributo | base | alíquota | valor | norma.
 5. Comparar carga total e efetiva, riscos, obrigações e o que mudaria o resultado. Não recomendar regime como decisão final.
 
