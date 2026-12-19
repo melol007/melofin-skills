@@ -1,0 +1,1 @@
+{"initial_amount": "1000.00", "monthly_contribution": "500.00", "months": 24, "target_amount": "15000.00", "rates": {"selic_annual_percent": "13.75", "tr_monthly_percent": "0.1417", "cdi_annual_percent": "13.65", "cdb_percent_of_cdi": "100"}}

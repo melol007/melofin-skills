@@ -1,0 +1,1 @@
+{"asset_value": "300000.00", "down_payment": "60000.00", "rate_percent": "11.5", "rate_period": "annual", "annual_rate_type": "effective", "term_months": 240, "system": "both", "monthly_income": "9000.00", "extra_amortizations": [{"month": 12, "amount": "10000.00"}], "extra_strategy": "reduce_term", "asset_type": "imovel"}
