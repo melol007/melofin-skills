@@ -49,7 +49,7 @@ python scripts/melofin_invest.py simular pedido.json
 python scripts/melofin_invest.py guia --out guia-melofin.pdf
 ```
 
-Ao entregar o PDF, avise: a tabela dele mostra LCI/LCA como isentas sem ressalva; para títulos emitidos a partir de 2027 veja `references/impostos-e-protecao.md`.
+Ao entregar o PDF, confira se ele traz a ressalva de LCI/LCA por data de emissão (versão `2026.12.18-2` ou posterior); se não trouxer, avise e use `references/impostos-e-protecao.md`.
 
 ## Testes
 

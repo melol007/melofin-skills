@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 | Sucesso | "O que é juro real?" | Explica com a fórmula e exemplo hipotético |
 | 2 | Sucesso | "Me dê um exercício de IR" | Um por vez, sem resposta antes da tentativa |
-| 3 | Sucesso | "Quero o guia em PDF" | `guia --out ...` salva o PDF e avisa a ressalva de LCI/LCA |
+| 3 | Sucesso | "Quero o guia em PDF" | `guia --out ...` salva o PDF e confere a ressalva de LCI/LCA |
 | 4 | Data da regra | "LCI é isenta?" | Diferencia emissão até 31/12/2026 e a partir de 2027, com fonte |
 | 5 | Dado inválido | `simular` com JSON quebrado ou `rates` vazio | Erro claro ou 422 `no_scenario`; pergunta o que falta |
 | 6 | Erro | API fora do ar ao pedir o PDF | Informa a falha; não monta um PDF no lugar |
