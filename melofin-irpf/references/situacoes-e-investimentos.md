@@ -16,7 +16,8 @@ Valores e fontes em `valores-e-fontes.json`. Casos com valor alto: procure conta
 | Ações (venda) | Isento se as vendas do mês somarem até R$ 20.000 (operações à vista); senão 15%; day trade 20%, sem essa isenção | Apurar por mês e pagar DARF |
 | FII | Venda de cotas com lucro: 20%. Rendimento mensal isento se atendidas as condições (bolsa, 100+ cotistas, menos de 10% das cotas) | Declarar os dois |
 | Renda fixa (CDB, Tesouro) | 22,5% até 180 dias; 20% até 360; 17,5% até 720; 15% depois. Retido na fonte | Usar o informe |
-| LCI, LCA, CRI, CRA | Isentos (conferir mudanças da Lei 15.588/2026) | Declarar em isentos |
+| LCI, LCA, CRI, CRA emitidos e integralizados até 31/12/2026 | Isentos, mesmo se negociados depois | Declarar em isentos |
+| LCI, LCA, CRI, CRA emitidos a partir de 01/01/2027 | 5% retido na fonte (Lei 15.588/2026, arts. 36, 38 e 40; `conferir` no DOU) | Guardar o informe e conferir onde declarar |
 | Exterior, inclusive cripto em corretora de fora | 15% ao ano na declaração (Lei 14.754/2023) | Separar rendimentos e perdas |
 | Cripto no Brasil | **A confirmar**: regras de isenção e alíquota não verificadas | Guardar todos os extratos |
 

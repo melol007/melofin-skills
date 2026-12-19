@@ -9,6 +9,7 @@
     "a_confirmar": "não publicado ou não verificado"
   },
   "sources": {
+    "l15588": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm",
     "tab2026": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
     "tab2025": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2025",
     "quem": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/quem",
@@ -418,10 +419,17 @@
       "fonte_complementar": "l11033"
     },
     "lci_lca_cri_cra": {
-      "valor": "isentos para pessoa física; a Lei 15.588/2026 é anotada no dispositivo e não foi analisada",
-      "fonte": "l11033",
+      "valor": "emitidos e integralizados até 31/12/2026: isentos para pessoa física, mesmo se negociados depois",
+      "fonte": "l15588",
       "status": "conferir",
       "valid_from": "2005-01-01",
+      "valid_until": null
+    },
+    "lci_lca_cri_cra_emitidos_2027": {
+      "valor": {"irrf": 0.05, "emitidos_a_partir_de": "2027-01-01", "base_legal": "Lei 15.588/2026, arts. 36, 38 e 40"},
+      "fonte": "l15588",
+      "status": "conferir",
+      "valid_from": "2027-01-01",
       "valid_until": null
     },
     "exterior_aliquota": {
