@@ -7,7 +7,7 @@ Lê os valores de ../references/valores-e-fontes.json. Roda localmente, sem envi
 import argparse
 import json
 import sys
-from decimal import ROUND_HALF_UP, Decimal
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from pathlib import Path
 
 DADOS = Path(__file__).resolve().parent.parent / "references" / "valores-e-fontes.json"
@@ -68,9 +68,13 @@ def estimar(a):
 
 
 def dinheiro(texto):
-    x = Decimal(texto)
+    erro = argparse.ArgumentTypeError("use um número não negativo, com ponto decimal (ex.: 72000.50)")
+    try:
+        x = Decimal(texto)
+    except InvalidOperation:
+        raise erro from None
     if not x.is_finite() or x < 0:
-        raise argparse.ArgumentTypeError("use um número não negativo, com ponto decimal")
+        raise erro
     return x
 
 
