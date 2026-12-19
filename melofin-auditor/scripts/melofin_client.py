@@ -35,7 +35,7 @@ def encode_multipart(fields, files):
     for name, path in files.items():
         if os.path.getsize(path) > MAX_FILE_BYTES:
             raise ApiError(f"{os.path.basename(path)} excede 5 MB")
-        filename = os.path.basename(path).replace('"', "_")
+        filename = os.path.basename(path).replace('"', "_").replace("\r", "_").replace("\n", "_")
         mime = mimetypes.guess_type(filename)[0] or "application/octet-stream"
         with open(path, "rb") as handle:
             content = handle.read()

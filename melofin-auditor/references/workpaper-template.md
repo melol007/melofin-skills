@@ -14,10 +14,10 @@
 Objetivo, populações incluídas e **exclusões** (o que não foi examinado).
 
 ## 3. Metodologia
-Endpoint(s), data e hora da execução, parâmetros (`seed`, `window_days`, `reference_date`), versão da API e `catalog_version`. Materialidade: informada pelo usuário ou "não definida".
+Endpoint(s), data e hora da execução, parâmetros (`seed`, `window_days`, `reference_date`), versão da API e `catalog_version`, `rules_version` e, na RTC, `rule_id`/`revision`. Materialidade: informada pelo usuário ou "não definida".
 
 ## 4. Resultados
-Contagens retornadas pela API (ex.: `summary`), sem extrapolar. Registrar rejeições e linhas não lidas.
+Contagens retornadas pela API (ex.: `summary`), sem extrapolar. Registrar rejeições, linhas não lidas, `incomplete`, `notices` e `credit_lines`.
 
 ## 5. Achados
 | # | Evidência (documento/linha, código) | Critério | Condição | Causa | Recomendação |
